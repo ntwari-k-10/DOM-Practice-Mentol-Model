@@ -43,6 +43,11 @@ button:hover{
     box-shadow: 0 5px 5px rgba(0, 0, 0, 0.4);
 
 }
+button:active{
+    background-color: green;
+    box-shadow: none;
+    transition: .5s;
+}
 li{
     display:block;
     width: 80%;
@@ -72,6 +77,12 @@ li{
     opacity: 0.5;
     transition: 0.5s;
     box-shadow: 0 5px 5px rgba(0, 0, 0, 0.4);
+}
+.deletebutton:active{
+    background-color: red;
+    box-shadow: none;
+    transition: 0.5ms;
+
 }
 
 input{
