@@ -1,0 +1,82 @@
+body{
+    background:url(pexels-kindelmedia-7054786.jpg) no-repeat center center/cover  fixed;
+}
+legend{
+    text-align: center;
+    text-transform: uppercase;
+    font-size: 26px;
+    font-weight: 500;
+}
+.container{
+    width:60%;
+    background-color: white;
+    color:black;
+    margin:50px auto;
+    padding:20px;
+    border-radius:10px;
+}
+fieldset{
+    border:1px solid black;
+    padding:10px;
+    width: 80%;
+    margin: 20px auto;
+}
+#todoInput{
+    width: 60%;
+    padding: 10px;
+    margin: 10px auto;
+    display: block;
+}
+button{
+    height: 40px;
+    cursor: pointer;
+    background-color:green;
+    color: white;    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    margin-left: 78px;
+    
+}
+button:hover{
+    opacity: 0.5;
+    transition: 0.5s;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.4);
+
+}
+li{
+    display:block;
+    width: 80%;
+    border-bottom: 1px solid black;
+    margin: 20px;
+    padding: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 21px;
+    font-weight: 500;
+    font-style: italic;
+    text-transform: uppercase;
+    margin-left: 20px;
+
+}
+.deletebutton{
+    background-color: red;
+    color:white;
+    cursor:pointer;
+    font-weight: bold;
+    height: 40px;
+    margin-left: 200px;
+    vertical-align: bottom;
+    text-align: center;
+    
+}
+.deletebutton:hover{
+    opacity: 0.5;
+    transition: 0.5s;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.4);
+}
+
+input{
+    display: inline;
+    width: 20px;
+    height: 20px;
+}
+
