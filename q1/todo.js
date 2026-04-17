@@ -24,7 +24,7 @@ function addElem(){
 
         button.setAttribute('class','deletebutton');
         newTodo.appendChild(button);
-        ulElem.appendChild(check);
+        newTodo.prepend(check);
 
         ulElem.appendChild(newTodo);
 
